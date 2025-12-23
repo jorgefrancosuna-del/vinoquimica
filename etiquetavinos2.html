@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Vid de Baco - Ficha Técnica</title>
+    <style>
+        /* Estilos CSS para diseño limpio y adaptable a móviles */
+        :root {
+            --color-vino: #a3142e; /* Rojo vino */
+            --color-dorado: #c9a854; /* Dorado etiqueta */
+            --fondo-crema: #f7f4e9;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--fondo-crema);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        /* Cabecera con la imagen de la etiqueta */
+        .header-image-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: var(--color-vino);
+            text-align: center;
+        }
+        .header-image-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            max-height: 400px; /* Ajuste de altura máxima */
+            object-fit: cover;
+        }
+        .content {
+            padding: 25px;
+        }
+        h1 {
+            color: var(--color-vino);
+            text-align: center;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-weight: bold;
+            margin-top: 0;
+        }
+        h2 {
+            color: var(--color-vino);
+            border-bottom: 3px solid var(--color-dorado);
+            padding-bottom: 10px;
+            margin-top: 35px;
+            font-size: 1.4em;
+        }
+        /* Estilos para la tabla química */
+        .chem-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.95em;
+        }
+        .chem-table th, .chem-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .chem-table th {
+            background-color: var(--color-vino);
+            color: white;
+            font-weight: 600;
+        }
+        .chem-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #777;
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-image-container">
+            <img src="cabecera_etiqueta.png" alt="Etiqueta La Vid de Baco">
+        </div>
+
+        <div class="content">
+            <h1>La Vid de Baco</h1>
+            <p class="subtitle">Mencía 2025 - D.O. Ribeira Sacra</p>
+
+            <p>Bienvenido a la extensión digital de "La Vid de Baco". Este vino es un proyecto académico que busca fusionar la tradición vitivinícola de una de las zonas más fascinantes de España con el rigor del análisis enológico moderno.</p>
+
+            <h2>Viticultura Heroica: El Origen</h2>
+            <p>La imagen central de nuestra etiqueta no es decorativa; es una declaración de intenciones. Este vino procede de la <strong>Ribeira Sacra</strong>, un lugar donde el cultivo de la vid desafía a la gravedad.</p>
+            <p>El término "Viticultura Heroica" (reconocido internacionalmente por el CERVIM) se aplica aquí por las condiciones extremas de trabajo: viñedos plantados en <strong>terrazas o "socalcos"</strong> de piedra en las escarpadas laderas de los cañones fluviales del Sil y el Miño. Con pendientes que superan frecuentemente el 30% y llegan hasta el 80%, la mecanización es imposible. </p>
+            <p>Cada racimo es fruto del esfuerzo humano directo, vendimiado manualmente y transportado a cuestas. Este microclima único y los suelos de pizarra y esquisto confieren al vino una identidad mineral inconfundible.</p>
+
+            <h2>Nota de Cata (Análisis Sensorial)</h2>
+            <ul>
+                <li><strong>Vista:</strong> Presenta un color rojo picota de capa media-alta con vivos ribetes violáceos en el menisco, indicativo de su juventud y buena extracción.</li>
+                <li><strong>Nariz:</strong> Intensidad aromática alta, franca y limpia. Explosión de fruta roja fresca (frambuesa, grosella, cereza ácida) característica de la variedad Mencía, sostenida sobre un fondo mineral (pizarra mojada) y sutiles notas florales (violetas).</li>
+                <li><strong>Boca:</strong> Entrada fresca y amable. Paso por boca aterciopelado, con una acidez equilibrada que le aporta nervio y vivacidad. Taninos suaves, redondos y bien integrados. Final persistente y marcadamente frutal.</li>
+            </ul>
+
+            <h2>Parámetros Químicos (Análisis Instrumental)</h2>
+            <p>Como estudiante de química me interesa sobre todo la verdadera magia del vino, la que se da a nivel molecular. A continuación, se detallan los parámetros analíticos típicos para este perfil de Mencía joven de calidad:</p>
+            
+            <table class="chem-table">
+                <thead>
+                    <tr>
+                        <th>Parámetro Analítico</th>
+                        <th>Valor Típico</th>
+                        <th>Interpretación Breve</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Grado Alcohólico</strong></td>
+                        <td>12,5 % Vol.</td>
+                        <td>Alcohol moderado, estilo fresco y atlántico.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Acidez Total</strong> (expr. en ác. tartárico)</td>
+                        <td>5,4 g/L</td>
+                        <td>Aporta frescor y estructura para su conservación.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>pH</strong></td>
+                        <td>3.62</td>
+                        <td>Rango óptimo para la estabilidad del color (antocianos).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Azúcar Residual</strong></td>
+                        <td>< 2 g/L</td>
+                        <td>Vino seco. Fermentación alcohólica completa.</td>
+                    </tr>
+                     <tr>
+                        <td><strong>Acidez Volátil</strong> (expr. en ác. acético)</td>
+                        <td>0,45 g/L</td>
+                        <td>Baja, indicativo de sanidad de uva y proceso limpio.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sulfuroso Total</strong></td>
+                        <td>70 mg/L</td>
+                        <td>Dosis ajustada para protección antioxidante sin enmascarar aromas.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="footer">
+            <p>Proyecto académico de Química - Aula de Vinos 2025.<br>No apto para consumo comercial.</p>
+        </div>
+    </div>
+</body>
+</html>
